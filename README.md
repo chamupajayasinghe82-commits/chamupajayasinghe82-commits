@@ -67,3 +67,12 @@
 <p align="center">
   <i>Turning data into insights, and insights into impact.</i>
 </p>
+
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chamupajayasinghe82-commits/chamupajayasinghe82-commits/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
