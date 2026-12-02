@@ -76,3 +76,14 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/chamupajayasinghe82-commits/chamupajayasinghe82-commits/output/github-snake-dark.svg" alt="Snake animation" />
 </p>
+
+
+---
+
+## 🌌 3D Contribution Graph
+
+<p align="center">
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph"/>
+</p>
+
+---
